@@ -59,6 +59,11 @@ title: Hi!!!我是柯宇！
     <p class="post-item-meta">定时器是计数器 · 时基单元的组成 · 时钟来源 · PSC 与 ARR · RCR</p>
     <p class="post-item-excerpt">定时器其实是一个计数器：给一个稳定的时钟，它一个脉冲加一，加到设定的数就报一次事件。按时基单元的组成走一遍——时钟从哪来、PSC 怎么降频、CNT 与 ARR 怎么定一个周期、RCR 怎么把周期延长若干倍。</p>
   </li>
+  <li class="post-item">
+    <h2 class="post-item-title"><a href="{{ '/stm32/outcompare.html' | relative_url }}">八、输出比较</a></h2>
+    <p class="post-item-meta">四个通道 · PWM 与占空比 · 八种输出模式 · 极性与互补 · TIM1 呼吸灯</p>
+    <p class="post-item-excerpt">定时器一半在数时间，一半在往外送波形：CNT 一路数下去，CCR 在某个位置横着切一刀，引脚上就出来一段高低电平，周期由 ARR 定，占空比由 CCR 定。走一遍 1ms 的 PWM 怎么切出来，再看八种输出模式和 TIM1 的两路互补呼吸灯。</p>
+  </li>
 </ul>
 
 # 无心漫谈
