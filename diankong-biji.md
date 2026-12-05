@@ -6,7 +6,7 @@ permalink: /diankong-biji/
 
 <p class="column-intro">长期坑，不定期更新，个人笔记。</p>
 
-<h2 class="chapter-heading">篇目<span class="chapter-count">共 6 篇</span></h2>
+<h2 class="chapter-heading">篇目<span class="chapter-count">共 7 篇</span></h2>
 
 <ul class="post-list">
   <li class="post-item">
@@ -36,6 +36,11 @@ permalink: /diankong-biji/
   </li>
   <li class="post-item">
     <h2 class="post-item-title"><a href="{{ '/stm32/code.html' | relative_url }}">六、收发部分的代码整理</a></h2>
+  </li>
+  <li class="post-item">
+    <h2 class="post-item-title"><a href="{{ '/stm32/timer.html' | relative_url }}">七、时基单元</a></h2>
+    <p class="post-item-meta">定时器是计数器 · 时基单元的组成 · 时钟来源 · PSC 与 ARR · RCR</p>
+    <p class="post-item-excerpt">定时器其实是一个计数器：给一个稳定的时钟，它一个脉冲加一，加到设定的数就报一次事件。按时基单元的组成走一遍——时钟从哪来、PSC 怎么降频、CNT 与 ARR 怎么定一个周期、RCR 怎么把周期延长若干倍。</p>
   </li>
 </ul>
 
